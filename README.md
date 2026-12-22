@@ -1,6 +1,6 @@
 # Hi, I'm Bhargavi
 
-I'm a bioanalytical scientist from India. For about five years I have measured drug concentrations by LC-MS/MS, in regulated bioanalysis and discovery DMPK labs, for small molecules and therapeutic peptides.
+I'm a bioanalytical scientist from India. For about five years I have measured drug concentrations by LC-MS/MS, in regulated bioanalysis and discovery DMPK labs, for small molecules and therapeutic peptides.Now I'm learning to model those numbers.
 
 ### In the lab
 - LC-MS/MS method development and validation (ICH M10) in plasma, blood, urine, serum and tissue
